@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Faculdade</string>
+    <string name="configuracao_txt">Configuração</string>
+    <string name="sobre_txt">Sobre</string>
+    <string name="sair_txt">Sair</string>
+    <string name="voltar_txt">Voltar</string>
+</resources>
